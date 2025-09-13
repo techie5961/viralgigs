@@ -1,0 +1,13 @@
+button.active{
+    /* -webkit-mask:var(--svg) no-repeat center;
+    background-color:red; */
+    background-image:var(--svg) !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    color:transparent !important;
+    pointer-events: none !important;
+    background-size:contain;
+    background-origin: content-box;
+   
+
+}
